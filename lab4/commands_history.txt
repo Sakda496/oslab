@@ -1,0 +1,50 @@
+   52  mkdir -p lab2
+   53  cd lab2
+   54  mkdir -p lab2
+   55  mkdir -p lab2/ex1/etc/network          lab2/ex1/etc/systemd/system          lab2/ex1/etc/systemd/user          lab2/ex1/etc/udev/rules.d          lab2/ex1/home/lost+found          lab2/ex1/home/user/Documents          lab2/ex2
+   56  touch lab2/ex1/etc/network/interfaces
+   57  touch lab2/ex1/etc/systemd/resolved.conf
+   58  touch lab2/ex1/etc/systemd/system.conf
+   59  touch lab2/ex1/etc/systemd/user.conf
+   60  touch lab2/ex1/etc/udev/udev.conf
+   61  touch lab2/ex1/ex1_command_history.txt
+   62  touch lab2/ex1/result1.txt
+   63  touch lab2/ex2/ex2_command_history.txt
+   64  tree lab2
+   65  mkdir -p lab2
+   66  mkdir -p lab2/ex1/etc/network          lab2/ex1/etc/systemd/system          lab2/ex1/etc/systemd/user          lab2/ex1/etc/udev/rules.d          lab2/ex1/home/lost+found          lab2/ex1/home/user/Documents          lab2/ex2
+   67  touch lab2/ex1/etc/network/interfaces
+   68  touch lab2/ex1/etc/systemd/resolved.conf
+   69  touch lab2/ex1/etc/systemd/system.conf
+   70  touch lab2/ex1/etc/systemd/user.conf
+   71  touch lab2/ex1/etc/udev/udev.conf
+   72  touch lab2/ex1/ex1_command_history.txt
+   73  touch lab2/ex1/result1.txt
+   74  touch lab2/ex2/ex2_command_history.txt
+   75  tree lab2
+   76  rm -r lab2
+   77  rm-r lab2
+   78  rm -r lab2
+   79  mkdir -p lab2
+   80  mkdir -p lab2/ex1/etc/network          lab2/ex1/etc/systemd/system          lab2/ex1/etc/systemd/user          lab2/ex1/etc/udev/rules.d          lab2/ex1/home/lost+found          lab2/ex1/home/user/Documents          lab2/ex2
+   81  touch lab2/ex1/etc/network/interfaces
+   82  touch lab2/ex1/etc/systemd/resolved.conf
+   83  touch lab2/ex1/etc/systemd/system.conf
+   84  touch lab2/ex1/etc/systemd/user.conf
+   85  touch lab2/ex1/etc/udev/udev.conf
+   86  touch lab2/ex1/ex1_command_history.txt
+   87  touch lab2/ex1/result1.txt
+   88  touch lab2/ex2/ex2_command_history.txt
+   89  tree lab2
+   90  cd /home/gic-cheng-sakda/Desktop/TPOS
+   91  ls
+   92  mkdir lab4
+   93  ls -l ~ > ~/lab4/contents.txt
+   94  sort contents.txt >> contents-sorted.txt
+   95  cd lab4
+   96  sort contents.txt >> contents-sorted.txt
+   97  tail -n 9 contents.txt | wc - m
+   98  cd lab4
+   99  tail -n 9 contents.txt | wc - m
+  100  find /usr/share -name test
+  101  history | tail -n 50 > ~/lab4/commands_history.txt

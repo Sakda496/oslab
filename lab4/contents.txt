@@ -1,0 +1,6 @@
+total 12
+-rw-rw-r-- 1 gic-cheng-sakda gic-cheng-sakda    0 Nov 27 15:15 contents-sorted.txt
+-rw-rw-r-- 1 gic-cheng-sakda gic-cheng-sakda    0 Oct 16 16:27 file1
+drwxrwxr-x 4 gic-cheng-sakda gic-cheng-sakda 4096 Oct 16 16:37 lab1
+drwxrwxr-x 4 gic-cheng-sakda gic-cheng-sakda 4096 Oct 23 16:17 lab2
+drwxrwxr-x 2 gic-cheng-sakda gic-cheng-sakda 4096 Nov 27 15:28 lab4
